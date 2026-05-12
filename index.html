@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pranjali Sakure | Global AI Systems</title>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/js/all.min.js"></script>
+    <style>
+        :root { --accent: #00f2ff; --bg: #030712; --card: #111827; --text: #f3f4f6; --dim: #94a3b8; }
+        body { background: var(--bg); color: var(--text); font-family: 'Inter', sans-serif; margin: 0; line-height: 1.6; }
+        .container { max-width: 1100px; margin: 0 auto; padding: 20px; }
+        
+        nav { padding: 30px 0; display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid #1f2937; }
+        header { padding: 80px 0; }
+        
+        header h1 { 
+            font-size: clamp(2.5rem, 8vw, 3.5rem); /* Improved for mobile */
+            margin: 0; 
+            background: linear-gradient(to right, #fff, var(--accent)); 
+            -webkit-background-clip: text; 
+            background-clip: text; /* FIXED: Standard property for Line 15 */
+            -webkit-text-fill-color: transparent; 
+        }
+        
+        section { padding: 40px 0; }
+        h2 { color: var(--accent); font-size: 1.8rem; margin-bottom: 25px; display: flex; align-items: center; gap: 10px; }
+
+        .future-map { background: radial-gradient(circle at center, #111827 0%, #030712 100%); padding: 40px; border-radius: 20px; border: 1px solid #1f2937; margin-bottom: 40px; }
+        .map-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 20px; text-align: center; }
+        .map-item { padding: 20px; border: 1px solid rgba(0, 242, 255, 0.1); border-radius: 12px; }
+        .map-item i { font-size: 2rem; color: var(--accent); margin-bottom: 10px; }
+
+        .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 20px; }
+        .card { background: var(--card); padding: 25px; border-radius: 12px; border: 1px solid #1f2937; transition: 0.3s; position: relative; height: 100%; }
+        .card:hover { border-color: var(--accent); transform: translateY(-5px); }
+        .tag { background: rgba(0, 242, 255, 0.1); color: var(--accent); padding: 4px 10px; border-radius: 4px; font-size: 0.7rem; font-weight: bold; margin-right: 5px; }
+        
+        .skills-container { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 10px; }
+        .skill-node { background: #1f2937; border: 1px solid #374151; padding: 8px 15px; border-radius: 8px; font-size: 0.85rem; font-weight: 600; color: var(--accent); transition: 0.3s; }
+        .skill-node:hover { background: var(--accent); color: #030712; }
+
+        .highlight-list { list-style: none; padding: 0; }
+        .highlight-list li { margin-bottom: 15px; padding-left: 20px; border-left: 2px solid var(--accent); }
+        .highlight-list li strong { color: var(--accent); display: block; font-size: 1.1rem; }
+
+        .ai-task { background: #0a1122; border: 2px dashed var(--accent); padding: 30px; border-radius: 15px; text-align: center; margin-top: 20px; }
+        .node { display: inline-block; width: 12px; height: 12px; background: var(--accent); border-radius: 50%; margin: 0 5px; opacity: 0.2; transition: 0.3s; }
+        .active { opacity: 1; box-shadow: 0 0 10px var(--accent); transform: scale(1.3); }
+
+        .btn { background: var(--accent); color: #030712; border: none; padding: 12px 24px; border-radius: 6px; font-weight: bold; cursor: pointer; margin-top: 15px; transition: 0.3s; text-decoration: none; display: inline-block; }
+        .btn:hover { box-shadow: 0 0 15px var(--accent); letter-spacing: 1px; }
+        footer { text-align: center; padding: 80px 20px; color: var(--dim); border-top: 1px solid #1f2937; }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <nav>
+        <div style="font-weight:900; font-size:1.4rem; color:var(--accent)">PRANJALI.AI</div>
+        <div>
+            <a href="https://github.com/pranjalisakure" target="_blank" style="color:white; margin-left:20px;"><i class="fab fa-github"></i></a>
+            <a href="https://linkedin.com/in/pranjali-sakure" target="_blank" style="color:white; margin-left:20px;"><i class="fab fa-linkedin"></i></a>
+        </div>
+    </nav>
+
+    <header>
+        <p style="color: var(--accent); font-weight: bold; letter-spacing: 2px;">GLOBAL AI ARCHITECT</p>
+        <h1>Pranjali Sakure</h1>
+        <p>B.Tech AI Engineering student specializing in Large Language Models (LLMs), Computer Vision, and Forensic Data Analytics.</p>
+    </header>
+
+    <section class="future-map">
+        <h2><i class="fas fa-globe-americas"></i> Global AI Evolution Map</h2>
+        <div class="map-grid">
+            <div class="map-item">
+                <i class="fas fa-microchip"></i>
+                <h3>Edge Intelligence</h3>
+                <p>AI running locally on billions of devices for instant global reasoning.</p>
+            </div>
+            <div class="map-item">
+                <i class="fas fa-network-wired"></i>
+                <h3>Agentic Swarms</h3>
+                <p>Global networks of autonomous agents collaborating across time zones.</p>
+            </div>
+            <div class="map-item">
+                <i class="fas fa-brain"></i>
+                <h3>General Agency</h3>
+                <p>Multimodal systems understanding global context, language, and culture.</p>
+            </div>
+        </div>
+    </section>
+
+    <section>
+        <h2><i class="fas fa-tools"></i> Technical Arsenal</h2>
+        <div class="grid">
+            <div class="card">
+                <h3>Languages & Frameworks</h3>
+                <div class="skills-container">
+                    <div class="skill-node">Python</div>
+                    <div class="skill-node">PyTorch</div>
+                    <div class="skill-node">C/C++</div>
+                    <div class="skill-node">SQL</div>
+                    <div class="skill-node">Node.JS</div>
+                    <div class="skill-node">Flask</div>
+                </div>
+            </div>
+            <div class="card">
+                <h3>AI & Vision</h3>
+                <div class="skills-container">
+                    <div class="skill-node">Deep Learning</div>
+                    <div class="skill-node">YOLO</div>
+                    <div class="skill-node">NLP</div>
+                    <div class="skill-node">Computer Vision</div>
+                    <div class="skill-node">LLMs</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section>
+        <h2><i class="fas fa-briefcase"></i> Professional Experience</h2>
+        <div class="grid">
+            <div class="card">
+                <h3>Navodita Infotech</h3>
+                <p style="color: var(--accent); font-weight: bold;">Machine Learning Intern | Nagpur</p>
+                <ul class="highlight-list">
+                    <li>Developed high-impact ML models achieving <strong>92% accuracy</strong>.</li>
+                    <li>Reduced training time by <strong>30%</strong> through advanced feature engineering.</li>
+                </ul>
+            </div>
+            <div class="card">
+                <h3>Prodigy InfoTech</h3>
+                <p style="color: var(--accent); font-weight: bold;">Machine Learning Intern | Remote</p>
+                <ul class="highlight-list">
+                    <li><strong>Customer Analytics:</strong> Engineered K-Means clustering for spending profiles.</li>
+                    <li><strong>Vision Systems:</strong> Implemented SVM classifiers for image recognition.</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <section>
+        <h2><i class="fas fa-graduation-cap"></i> Education</h2>
+        <div class="grid">
+            <div class="card">
+                <h3>B.Tech in Artificial Intelligence</h3>
+                <p><strong>G.H. Raisoni College of Engineering and Management</strong></p>
+                <p>Nagpur, India | Expected 2027</p>
+                <p style="color: var(--accent); font-weight: bold;">CGPA: 7.11/10.0</p>
+            </div>
+            <div class="card">
+                <h3>Higher Secondary Education</h3>
+                <p><strong>Defence Services Academy College</strong></p>
+                <p>Shahapur, India | 2023</p>
+                <p>Percentage: 56.67%</p>
+            </div>
+        </div>
+    </section>
+
+    <section>
+        <h2><i class="fas fa-code-branch"></i> Engineering Projects</h2>
+        <div class="grid">
+            <div class="card">
+                <h3>Llama-3.2 Architecture</h3>
+                <p>Custom PyTorch implementation of Llama-1B LLM from scratch, featuring SwiGLU activations and Multi-Head Attention.</p>
+                <span class="tag">PyTorch</span><span class="tag">Deep Learning</span>
+                <br><a href="https://github.com/pranjalisakure" class="btn" style="font-size:0.8rem;">View Demo Link →</a>
+            </div>
+            <div class="card">
+                <h3>License Plate OCR</h3>
+                <p>End-to-end computer vision for Indian vehicles using YOLO and EasyOCR with temporal stabilization buffers.</p>
+                <span class="tag">YOLO</span><span class="tag">Computer Vision</span>
+                <br><a href="https://github.com/pranjalisakure" class="btn" style="font-size:0.8rem;">View Demo Link →</a>
+            </div>
+            <div class="card">
+                <h3>Murf Translation Suite</h3>
+                <p>Gradio-based app for real-time chat translation and voice streaming using Murf TTS and PyDub.</p>
+                <span class="tag">NLP</span><span class="tag">Gradio</span>
+                <br><a href="https://github.com/pranjalisakure" class="btn" style="font-size:0.8rem;">View Demo Link →</a>
+            </div>
+        </div>
+    </section>
+
+    <section>
+        <div class="ai-task">
+            <h2>Live Global Inference Task</h2>
+            <p>This simulation represents how my <strong>Llama Architecture</strong> processes tokens across global network nodes.</p>
+            <div style="margin: 20px 0;">
+                <div class="node"></div><div class="node"></div><div class="node"></div><div class="node"></div><div class="node"></div><div class="node"></div><div class="node"></div>
+            </div>
+            <button class="btn" onclick="startTask()">EXECUTE GLOBAL TASK</button>
+            <p id="task-status" style="margin-top:15px; font-family:monospace; color:var(--accent); font-size:0.9rem;"></p>
+        </div>
+    </section>
+
+    <section>
+        <h2><i class="fas fa-trophy"></i> Key Achievements</h2>
+        <div class="grid">
+            <div class="card">
+                <h3><i class="fas fa-certificate"></i> Deloitte Data Analytics</h3>
+                <p><strong>Professional Certification (2026)</strong></p>
+                <p>Validated expertise in Forensic Technology and Data analysis through Deloitte's Job Simulation.</p>
+            </div>
+            <div class="card">
+                <h3><i class="fas fa-microphone"></i> RBUCON'25 Speaker</h3>
+                <p><strong>International Conference Presenter</strong></p>
+                <p>Presented research on "Enhanced IoT-Based Water Quality Monitoring System" at Ramdeobaba University.</p>
+            </div>
+            <div class="card">
+                <h3><i class="fas fa-hands-helping"></i> Marpu Foundation</h3>
+                <p><strong>Content Writing Intern (2025)</strong></p>
+                <p>Recognized for contributions as a Content Writing Intern from July 2025 to August 2025.</p>
+            </div>
+        </div>
+    </section>
+
+</div>
+
+<footer>
+    <p>Let's Build the Future Together</p>
+    <div style="margin: 15px 0;">
+        <a href="mailto:pranjalisakure9@gmail.com" style="color:var(--accent); text-decoration:none; margin: 0 10px;">Email</a> | 
+        <a href="https://linkedin.com/in/pranjali-sakure" style="color:var(--accent); text-decoration:none; margin: 0 10px;">LinkedIn</a>
+    </div>
+    <p>&copy; 2026 Pranjali Sakure | AI Engineering | Nagpur, India</p>
+</footer>
+
+<script>
+    function startTask() {
+        const nodes = document.querySelectorAll('.node');
+        const status = document.getElementById('task-status');
+        status.innerHTML = "Initializing Global Mesh Network...";
+        
+        nodes.forEach((node, i) => {
+            setTimeout(() => {
+                node.classList.add('active');
+                if(i === nodes.length - 1) status.innerHTML = "Task Complete: Global Weights Synchronized. LLM Optimized.";
+            }, i * 200);
+        });
+    }
+</script>
+
+</body>
+</html>
